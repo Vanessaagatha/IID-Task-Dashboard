@@ -1,0 +1,16 @@
+# Jangan pernah commit secret!
+.env
+.env.*
+
+# Dependencies & tooling
+node_modules/
+npm-debug.log*
+
+# Schema dari Developer Guides: dokumen internal AIESEC, simpan lokal saja
+docs/gis-api-schema.gql
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

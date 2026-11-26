@@ -1,0 +1,1726 @@
+{
+  "format": 1,
+  "entityId": 2871,
+  "entityName": "BINUS",
+  "fetchedAt": "2026-11-26T10:19:10.243Z",
+  "sources": {
+    "analytics": "ok",
+    "graphql": "ok"
+  },
+  "term": {
+    "start": "2026-02-01",
+    "end": "2026-11-26",
+    "ogx": {
+      "open": {
+        "value": 687,
+        "state": "ok"
+      },
+      "phases": {
+        "SU": {
+          "value": 702,
+          "state": "ok"
+        },
+        "APP": {
+          "value": 384,
+          "state": "ok",
+          "byProduct": {
+            "7": 129,
+            "8": 220,
+            "9": 35
+          }
+        },
+        "ACH": {
+          "value": 24,
+          "state": "ok",
+          "byProduct": {
+            "7": 23,
+            "8": 0,
+            "9": 1
+          }
+        },
+        "ACC": {
+          "value": 17,
+          "state": "ok",
+          "byProduct": {
+            "7": 17,
+            "8": 0,
+            "9": 0
+          }
+        },
+        "APD": {
+          "value": 11,
+          "state": "ok",
+          "byProduct": {
+            "7": 11,
+            "8": 0,
+            "9": 0
+          }
+        },
+        "RE": {
+          "value": 10,
+          "state": "ok",
+          "byProduct": {
+            "7": 10,
+            "8": 0,
+            "9": 0
+          }
+        },
+        "FI": {
+          "value": 13,
+          "state": "ok",
+          "byProduct": {
+            "7": 12,
+            "8": 1,
+            "9": 0
+          }
+        },
+        "CO": {
+          "value": 7,
+          "state": "ok",
+          "byProduct": {
+            "7": 7,
+            "8": 0,
+            "9": 0
+          }
+        }
+      }
+    },
+    "icx": {
+      "open": {
+        "value": 2,
+        "state": "ok"
+      },
+      "phases": {
+        "SU": {
+          "value": null,
+          "state": "not_applicable"
+        },
+        "APP": {
+          "value": 45,
+          "state": "ok",
+          "byProduct": {
+            "7": 45,
+            "8": 0,
+            "9": 0
+          }
+        },
+        "ACH": {
+          "value": 23,
+          "state": "ok",
+          "byProduct": {
+            "7": 23,
+            "8": 0,
+            "9": 0
+          }
+        },
+        "ACC": {
+          "value": 14,
+          "state": "ok",
+          "byProduct": {
+            "7": 14,
+            "8": 0,
+            "9": 0
+          }
+        },
+        "APD": {
+          "value": 10,
+          "state": "ok",
+          "byProduct": {
+            "7": 10,
+            "8": 0,
+            "9": 0
+          }
+        },
+        "RE": {
+          "value": 11,
+          "state": "ok",
+          "byProduct": {
+            "7": 11,
+            "8": 0,
+            "9": 0
+          }
+        },
+        "FI": {
+          "value": 11,
+          "state": "ok",
+          "byProduct": {
+            "7": 11,
+            "8": 0,
+            "9": 0
+          }
+        },
+        "CO": {
+          "value": 8,
+          "state": "ok",
+          "byProduct": {
+            "7": 8,
+            "8": 0,
+            "9": 0
+          }
+        }
+      }
+    }
+  },
+  "months": [
+    {
+      "month": "2026-02",
+      "start": "2026-02-01",
+      "end": "2026-02-28",
+      "partial": false,
+      "ogx": {
+        "open": {
+          "value": 103,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 108,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 21,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 21,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 2,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 0,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-03",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "partial": false,
+      "ogx": {
+        "open": {
+          "value": 83,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 83,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 41,
+            "state": "ok",
+            "byProduct": {
+              "7": 31,
+              "8": 10,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 2,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 0,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-04",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "partial": false,
+      "ogx": {
+        "open": {
+          "value": 44,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 44,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 34,
+            "state": "ok",
+            "byProduct": {
+              "7": 21,
+              "8": 13,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 7,
+            "state": "ok",
+            "byProduct": {
+              "7": 7,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 6,
+            "state": "ok",
+            "byProduct": {
+              "7": 6,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 0,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 19,
+            "state": "ok",
+            "byProduct": {
+              "7": 19,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 4,
+            "state": "ok",
+            "byProduct": {
+              "7": 4,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 2,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-05",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "partial": false,
+      "ogx": {
+        "open": {
+          "value": 63,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 64,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 43,
+            "state": "ok",
+            "byProduct": {
+              "7": 15,
+              "8": 25,
+              "9": 3
+            }
+          },
+          "ACH": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 2,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 1,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 0,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 11,
+            "state": "ok",
+            "byProduct": {
+              "7": 11,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 7,
+            "state": "ok",
+            "byProduct": {
+              "7": 7,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 5,
+            "state": "ok",
+            "byProduct": {
+              "7": 5,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 5,
+            "state": "ok",
+            "byProduct": {
+              "7": 5,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-06",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "partial": false,
+      "ogx": {
+        "open": {
+          "value": 38,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 41,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 76,
+            "state": "ok",
+            "byProduct": {
+              "7": 32,
+              "8": 39,
+              "9": 5
+            }
+          },
+          "ACH": {
+            "value": 5,
+            "state": "ok",
+            "byProduct": {
+              "7": 5,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 2,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 1,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 8,
+            "state": "ok",
+            "byProduct": {
+              "7": 8,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 8,
+            "state": "ok",
+            "byProduct": {
+              "7": 8,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 5,
+            "state": "ok",
+            "byProduct": {
+              "7": 5,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-07",
+      "start": "2026-07-01",
+      "end": "2026-07-31",
+      "partial": false,
+      "ogx": {
+        "open": {
+          "value": 25,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 27,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 35,
+            "state": "ok",
+            "byProduct": {
+              "7": 8,
+              "8": 24,
+              "9": 3
+            }
+          },
+          "ACH": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 5,
+            "state": "ok",
+            "byProduct": {
+              "7": 5,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 0,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 2,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 2,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 10,
+            "state": "ok",
+            "byProduct": {
+              "7": 10,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "partial": false,
+      "ogx": {
+        "open": {
+          "value": 95,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 95,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 28,
+            "state": "ok",
+            "byProduct": {
+              "7": 4,
+              "8": 23,
+              "9": 1
+            }
+          },
+          "ACH": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 5,
+            "state": "ok",
+            "byProduct": {
+              "7": 5,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 2,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 0,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 7,
+            "state": "ok",
+            "byProduct": {
+              "7": 7,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 5,
+            "state": "ok",
+            "byProduct": {
+              "7": 5,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "partial": false,
+      "ogx": {
+        "open": {
+          "value": 57,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 57,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 15,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 12,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 6,
+            "state": "ok",
+            "byProduct": {
+              "7": 6,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 4,
+            "state": "ok",
+            "byProduct": {
+              "7": 4,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 0,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 4,
+            "state": "ok",
+            "byProduct": {
+              "7": 4,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "partial": false,
+      "ogx": {
+        "open": {
+          "value": 162,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 164,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 45,
+            "state": "ok",
+            "byProduct": {
+              "7": 4,
+              "8": 41,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 1,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-11",
+      "start": "2026-11-01",
+      "end": "2026-11-26",
+      "partial": true,
+      "ogx": {
+        "open": {
+          "value": 17,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": 19,
+            "state": "ok"
+          },
+          "APP": {
+            "value": 46,
+            "state": "ok",
+            "byProduct": {
+              "7": 11,
+              "8": 12,
+              "9": 23
+            }
+          },
+          "ACH": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 1
+            }
+          },
+          "ACC": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 1,
+            "state": "ok",
+            "byProduct": {
+              "7": 1,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      },
+      "icx": {
+        "open": {
+          "value": 0,
+          "state": "ok"
+        },
+        "phases": {
+          "SU": {
+            "value": null,
+            "state": "not_applicable"
+          },
+          "APP": {
+            "value": 3,
+            "state": "ok",
+            "byProduct": {
+              "7": 3,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACH": {
+            "value": 2,
+            "state": "ok",
+            "byProduct": {
+              "7": 2,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "ACC": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "APD": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "RE": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "FI": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          },
+          "CO": {
+            "value": 0,
+            "state": "ok",
+            "byProduct": {
+              "7": 0,
+              "8": 0,
+              "9": 0
+            }
+          }
+        }
+      }
+    }
+  ]
+}
