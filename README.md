@@ -6,8 +6,6 @@ Made by Vanessa for the IID Web Development Staff Application 26.2.
 
 🔗 **Live:** https://vanessaagatha.github.io/IID-Task-Dashboard/
 
-![Dashboard screenshot](docs/screenshots/desktop.png)
-
 ---
 
 ## How to use it
@@ -90,7 +88,6 @@ js/mockData.js        demo numbers
 scripts/              fetch-expa-snapshot.mjs (runs on your laptop)
 data/                 expa-snapshot.json (the real numbers)
 tests/                automated tests
-docs/                 diagram, security and integration notes
 ```
 
 Before every push, run the tests:
@@ -103,7 +100,7 @@ If you change a calculation or the data format, please add or update a test in `
 
 Ideas for the next version:
 1. **Automatic updates:** a small backend (or a scheduled job) that keeps the token in a secret environment variable
-   and refreshes the data by itself, so nobody has to run the script by hand. The plan is in [`docs/architecture.md`](docs/architecture.md).
+   and refreshes the data by itself, so nobody has to run the script by hand.
 2. **Login with AIESEC**, so only members can see real numbers.
 3. **A monthly trend chart:** the monthly data is already in the snapshot.
 4. **Cohort conversion:** follow the same applicants through the funnel instead of comparing period counts.
