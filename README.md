@@ -6,6 +6,8 @@ Made by Vanessa for the IID Web Development Staff Application 26.2.
 
 🔗 **Live:** https://vanessaagatha.github.io/IID-Task-Dashboard/
 
+![Dashboard](screenshots/desktop.png)
+
 ---
 
 ## How to use it
